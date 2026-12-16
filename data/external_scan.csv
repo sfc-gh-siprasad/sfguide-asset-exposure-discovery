@@ -1,0 +1,194 @@
+obs_id,hostname,ip,open_ports,http_title,technology,cert_org,last_seen
+S0001,online.meridianbank.example,203.0.113.10,"80,443",Online Banking,Amazon load balancer,Meridian Bank N.A.,2026-11-30
+S0002,SECURE.MERIDIANBANK.EXAMPLE,203.0.113.11,443,Secure sign in,Node.js Express,Meridian Bank N.A.,2026-11-25
+S0003,STATIC.MERIDIANBANK.EXAMPLE,203.0.113.12,443,Online Banking,Envoy proxy,Meridian Bank N.A.,2026-11-30
+S0004,login.meridianbank.example,203.0.113.13,443,Sign in,nginx 1.25,Meridian Bank N.A.,2026-11-26
+S0005,login-01.meridianbank.example,203.0.113.14,"80,443",Sign in,Envoy proxy,Meridian Bank N.A.,2026-11-24
+S0006,secure-02.meridianbank.example,203.0.113.15,443,Secure sign in,Amazon load balancer,Meridian Bank N.A.,2026-11-25
+S0007,LOGIN-03.MERIDIANBANK.EXAMPLE,203.0.113.16,443,Sign in,Node.js Express,Meridian Bank N.A.,2026-11-26
+S0008,api.meridianbank.example,203.0.113.17,443,Mobile Banking API,Envoy proxy,Meridian Bank N.A.,2026-11-30
+S0009,m.meridianbank.example,203.0.113.18,443,Mobile Banking API,Amazon load balancer,Meridian Bank N.A.,2026-11-30
+S0010,push.meridianbank.example,203.0.113.19,443,Mobile Banking API,Amazon load balancer,Meridian Bank N.A.,2026-11-27
+S0011,api-gw.meridianbank.example,203.0.113.20,443,Mobile Banking API,Node.js Express,Meridian Bank N.A.,2026-11-29
+S0012,API-GW-01.MERIDIANBANK.EXAMPLE,203.0.113.21,443,Mobile Banking API,Envoy proxy,Meridian Bank N.A.,2026-11-27
+S0013,api-02.meridianbank.example,203.0.113.22,443,Mobile Banking API,Node.js Express,Meridian Bank N.A.,2026-11-29
+S0014,push-03.meridianbank.example,203.0.113.23,443,Mobile Banking API,Envoy proxy,Meridian Bank N.A.,2026-11-28
+S0015,m-04.meridianbank.example,203.0.113.24,443,Mobile Banking API,nginx 1.25,Meridian Bank N.A.,2026-11-30
+S0016,m-05.meridianbank.example,203.0.113.25,443,Mobile Banking API,Envoy proxy,Meridian Bank N.A.,2026-11-29
+S0017,api-gw-06.meridianbank.example,203.0.113.26,443,Mobile Banking API,nginx 1.25,Meridian Bank N.A.,2026-11-30
+S0018,rewards.meridianbank.example,192.0.2.10,443,Card Rewards,IIS 10.0,Meridian Bank N.A.,2026-11-27
+S0019,rewards-api.meridianbank.example.,192.0.2.11,"80,443",Card Rewards,IIS 10.0,Meridian Bank N.A.,2026-11-30
+S0020,redeem.meridianbank.example,192.0.2.12,443,Card Rewards,IIS 10.0,Meridian Bank N.A.,2026-11-28
+S0021,rewards-01.meridianbank.example,192.0.2.13,443,Card Rewards,Kestrel,Meridian Bank N.A.,2026-11-24
+S0022,rewards-api-02.meridianbank.example,192.0.2.14,443,Card Rewards,IIS 10.0,Meridian Bank N.A.,2026-11-30
+S0023,redeem-03.meridianbank.example,192.0.2.15,443,Card Rewards,IIS 10.0,Meridian Bank N.A.,2026-11-26
+S0024,rewards-api-04.meridianbank.example,192.0.2.16,443,Card Rewards,nginx 1.25,Meridian Bank N.A.,2026-11-30
+S0025,3ds.meridianpay.example,198.51.100.10,443,Card Authorization Gateway,Apache httpd 2.4,Meridian Bank N.A.,2026-11-26
+S0026,auth.meridianpay.example,198.51.100.11,443,Card Authorization Gateway,Apache httpd 2.4,Meridian Bank N.A.,2026-11-24
+S0027,acs.meridianpay.example,198.51.100.12,443,Card Authorization Gateway,Apache httpd 2.4,Meridian Bank N.A.,2026-11-25
+S0028,acs-01.meridianpay.example,198.51.100.13,443,Card Authorization Gateway,IIS 10.0,Meridian Bank N.A.,2026-11-28
+S0029,acs-02.meridianpay.example,198.51.100.14,443,Card Authorization Gateway,Apache httpd 2.4,Meridian Bank N.A.,2026-11-27
+S0030,3ds-03.meridianpay.example,198.51.100.15,443,Card Authorization Gateway,F5 BIG-IP,Meridian Bank N.A.,2026-11-28
+S0031,acs-04.meridianpay.example,198.51.100.16,443,Card Authorization Gateway,F5 BIG-IP,Meridian Bank N.A.,2026-11-30
+S0032,3ds-05.meridianpay.example,198.51.100.17,443,Card Authorization Gateway,nginx 1.24,Meridian Bank N.A.,2026-11-25
+S0033,auth-06.meridianpay.example,198.51.100.18,443,Card Authorization Gateway,Apache httpd 2.4,Meridian Bank N.A.,2026-11-29
+S0034,acs-07.meridianpay.example,198.51.100.19,443,Card Authorization Gateway,F5 BIG-IP,Meridian Bank N.A.,2026-11-26
+S0035,acs-08.meridianpay.example,198.51.100.20,443,Card Authorization Gateway,Apache httpd 2.4,Meridian Bank N.A.,2026-11-27
+S0036,merchants.meridianpay.example,203.0.113.27,443,Merchant Payments Portal,Envoy proxy,Meridian Bank N.A.,2026-11-26
+S0037,pay.meridianpay.example,203.0.113.28,443,Merchant Payments Portal,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0038,checkout.meridianpay.example,203.0.113.29,443,Merchant Payments Portal,nginx 1.25,Meridian Bank N.A.,2026-11-27
+S0039,links.meridianpay.example,203.0.113.30,443,Merchant Payments Portal,Node.js Express,Meridian Bank N.A.,2026-11-30
+S0040,pay-01.meridianpay.example,203.0.113.31,443,Merchant Payments Portal,Amazon load balancer,Meridian Bank N.A.,2026-11-26
+S0041,links-02.meridianpay.example,203.0.113.32,443,Merchant Payments Portal,nginx 1.25,Meridian Bank N.A.,2026-11-27
+S0042,checkout-03.meridianpay.example,203.0.113.33,443,Merchant Payments Portal,Envoy proxy,Meridian Bank N.A.,2026-11-30
+S0043,pay-04.meridianpay.example,203.0.113.34,"80,443",Merchant Payments Portal,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0044,www.links-05.meridianpay.example,203.0.113.35,443,Merchant Payments Portal,Amazon load balancer,Meridian Bank N.A.,2026-11-28
+S0045,merchants-06.meridianpay.example,203.0.113.36,443,Merchant Payments Portal,Amazon load balancer,Meridian Bank N.A.,2026-11-29
+S0046,rtp.meridianpay.example,198.51.100.21,443,Real-Time Payments Hub,IIS 10.0,Meridian Bank N.A.,2026-11-29
+S0047,rtp-callback.meridianpay.example,198.51.100.22,443,Real-Time Payments Hub,nginx 1.24,Meridian Bank N.A.,2026-11-29
+S0048,partners.meridianpay.example,198.51.100.23,443,Real-Time Payments Hub,nginx 1.24,Meridian Bank N.A.,2026-11-30
+S0049,rtp-callback-01.meridianpay.example,198.51.100.24,443,Real-Time Payments Hub,F5 BIG-IP,Meridian Bank N.A.,2026-11-24
+S0050,rtp-02.meridianpay.example,198.51.100.25,443,Real-Time Payments Hub,nginx 1.24,Meridian Bank N.A.,2026-11-30
+S0051,partners-03.meridianpay.example,198.51.100.26,443,Real-Time Payments Hub,F5 BIG-IP,Meridian Bank N.A.,2026-11-27
+S0052,rtp-callback-04.meridianpay.example,198.51.100.27,443,Real-Time Payments Hub,Apache httpd 2.4,Meridian Bank N.A.,2026-11-26
+S0053,RTP-05.MERIDIANPAY.EXAMPLE,198.51.100.28,443,Real-Time Payments Hub,nginx 1.24,Meridian Bank N.A.,2026-11-27
+S0054,partners-06.meridianpay.example,198.51.100.29,443,Real-Time Payments Hub,nginx 1.24,Meridian Bank N.A.,2026-11-30
+S0055,wealth.meridianbank.example,192.0.2.17,443,Wealth Client Portal,IIS 10.0,Meridian Bank N.A.,2026-11-27
+S0056,advisor.meridianbank.example,192.0.2.18,443,Wealth Client Portal,Kestrel,Meridian Bank N.A.,2026-11-30
+S0057,docs-wealth.meridianbank.example,192.0.2.19,"80,443",Wealth Client Portal,Azure App Service,Meridian Bank N.A.,2026-11-24
+S0058,advisor-01.meridianbank.example,192.0.2.20,443,Wealth Client Portal,Kestrel,Meridian Bank N.A.,2026-11-25
+S0059,docs-wealth-02.meridianbank.example,192.0.2.21,443,Wealth Client Portal,nginx 1.25,Meridian Bank N.A.,2026-11-30
+S0060,wealth-03.meridianbank.example,192.0.2.22,443,Wealth Client Portal,Azure App Service,Meridian Bank N.A.,2026-11-30
+S0061,docs-wealth-04.meridianbank.example,192.0.2.23,443,Wealth Client Portal,nginx 1.25,Meridian Bank N.A.,2026-11-30
+S0062,mortgage.meridianbank.example,203.0.113.37,443,Mortgage Origination,Node.js Express,Meridian Bank N.A.,2026-11-25
+S0063,brokers.meridianbank.example,203.0.113.38,"80,443",Mortgage Origination,Envoy proxy,Meridian Bank N.A.,2026-11-27
+S0064,upload.meridianbank.example,203.0.113.39,443,Mortgage Origination,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0065,upload-01.meridianbank.example,203.0.113.40,443,Mortgage Origination,Node.js Express,Meridian Bank N.A.,2026-11-26
+S0066,BROKERS-02.MERIDIANBANK.EXAMPLE,203.0.113.41,443,Mortgage Origination,Amazon load balancer,Meridian Bank N.A.,2026-11-24
+S0067,upload-03.meridianbank.example,203.0.113.42,443,Mortgage Origination,nginx 1.25,Meridian Bank N.A.,2026-11-25
+S0068,upload-04.meridianbank.example,203.0.113.43,443,Mortgage Origination,Envoy proxy,Meridian Bank N.A.,2026-11-28
+S0069,MORTGAGE-05.MERIDIANBANK.EXAMPLE,203.0.113.44,443,Mortgage Origination,Node.js Express,Meridian Bank N.A.,2026-11-25
+S0070,brokers-06.meridianbank.example,203.0.113.45,443,Mortgage Origination,Envoy proxy,Meridian Bank N.A.,2026-11-29
+S0071,sbl.meridianbank.example,203.0.113.46,443,Small Business Lending,Amazon load balancer,Meridian Bank N.A.,2026-11-28
+S0072,sbl-api.meridianbank.example,203.0.113.47,443,Small Business Lending,Amazon load balancer,Meridian Bank N.A.,2026-11-29
+S0073,sbl-01.meridianbank.example,203.0.113.48,443,Small Business Lending,Amazon load balancer,Meridian Bank N.A.,2026-11-26
+S0074,sbl-02.meridianbank.example,203.0.113.49,443,Small Business Lending,nginx 1.25,Meridian Bank N.A.,2026-11-24
+S0075,sbl-api-03.meridianbank.example,203.0.113.50,443,Small Business Lending,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0076,offers.meridianbank.example,203.0.113.51,443,Campaign Microsites,Envoy proxy,Meridian Bank N.A.,2026-11-28
+S0077,promo.meridianbank.example,203.0.113.52,443,Campaign Microsites,Amazon load balancer,Meridian Bank N.A.,2026-11-25
+S0078,www.promo-01.meridianbank.example,203.0.113.53,443,Campaign Microsites,Envoy proxy,Meridian Bank N.A.,2026-11-30
+S0079,offers-02.meridianbank.example,203.0.113.54,443,Campaign Microsites,Envoy proxy,Meridian Bank N.A.,2026-11-30
+S0080,offers-03.meridianbank.example,203.0.113.55,443,Campaign Microsites,Node.js Express,Meridian Bank N.A.,2026-11-24
+S0081,promo-04.meridianbank.example,203.0.113.56,443,Campaign Microsites,Envoy proxy,Meridian Bank N.A.,2026-11-30
+S0082,promo-05.meridianbank.example,203.0.113.57,443,Campaign Microsites,Envoy proxy,Meridian Bank N.A.,2026-11-29
+S0083,promo-06.meridianbank.example,203.0.113.58,443,Campaign Microsites,Amazon load balancer,Meridian Bank N.A.,2026-11-29
+S0084,promo-07.meridianbank.example.,203.0.113.59,443,Campaign Microsites,nginx 1.25,Meridian Bank N.A.,2026-11-27
+S0085,careers.meridianbank.example,198.51.100.30,443,Corporate Website,nginx 1.24,Meridian Bank N.A.,2026-11-27
+S0086,investors.meridianbank.example,198.51.100.31,443,Corporate Website,F5 BIG-IP,Meridian Bank N.A.,2026-11-26
+S0087,branches.meridianbank.example,198.51.100.32,443,Corporate Website,nginx 1.24,Meridian Bank N.A.,2026-11-30
+S0088,investors-01.meridianbank.example,198.51.100.33,443,Corporate Website,nginx 1.24,Meridian Bank N.A.,2026-11-25
+S0089,careers-02.meridianbank.example,198.51.100.34,443,Corporate Website,F5 BIG-IP,Meridian Bank N.A.,2026-11-30
+S0090,investors-03.meridianbank.example,198.51.100.35,443,Corporate Website,Apache httpd 2.4,Meridian Bank N.A.,2026-11-28
+S0091,investors-04.meridianbank.example,198.51.100.36,443,Corporate Website,IIS 10.0,Meridian Bank N.A.,2026-11-25
+S0092,careers-05.meridianbank.example,198.51.100.37,443,Corporate Website,IIS 10.0,Meridian Bank N.A.,2026-11-30
+S0093,investors-06.meridianbank.example,198.51.100.38,"80,443",Corporate Website,F5 BIG-IP,Meridian Bank N.A.,2026-11-27
+S0094,meridianbank.example,198.51.100.39,443,Corporate Website,nginx 1.24,Meridian Bank N.A.,2026-11-27
+S0095,treasury.meridianbank.example,198.51.100.40,443,Treasury Management,Apache httpd 2.4,Meridian Bank N.A.,2026-11-24
+S0096,www.wires.meridianbank.example,198.51.100.41,443,Treasury Management,IIS 10.0,Meridian Bank N.A.,2026-11-28
+S0097,fx.meridianbank.example,198.51.100.42,443,Treasury Management,nginx 1.24,Meridian Bank N.A.,2026-11-29
+S0098,treasury-01.meridianbank.example,198.51.100.43,443,Treasury Management,F5 BIG-IP,Meridian Bank N.A.,2026-11-25
+S0099,fx-02.meridianbank.example,198.51.100.44,443,Treasury Management,nginx 1.24,Meridian Bank N.A.,2026-11-30
+S0100,wires-03.meridianbank.example,198.51.100.45,"80,443",Treasury Management,nginx 1.24,Meridian Bank N.A.,2026-11-28
+S0101,fx-04.meridianbank.example,198.51.100.46,443,Treasury Management,F5 BIG-IP,Meridian Bank N.A.,2026-11-25
+S0102,fx-05.meridianbank.example,198.51.100.47,443,Treasury Management,F5 BIG-IP,Meridian Bank N.A.,2026-11-27
+S0103,fx-06.meridianbank.example,198.51.100.48,"80,443",Treasury Management,IIS 10.0,Meridian Bank N.A.,2026-11-25
+S0104,id.meridianbank.example,203.0.113.60,443,Sign in,nginx 1.25,Meridian Bank N.A.,2026-11-29
+S0105,sso.meridianbank.example,203.0.113.61,443,Sign in,nginx 1.25,Meridian Bank N.A.,2026-11-26
+S0106,mfa.meridianbank.example,203.0.113.62,443,Customer Identity,Envoy proxy,Meridian Bank N.A.,2026-11-29
+S0107,sso-01.meridianbank.example,203.0.113.63,443,Sign in,nginx 1.25,Meridian Bank N.A.,2026-11-29
+S0108,sso-02.meridianbank.example,203.0.113.64,443,Sign in,Node.js Express,Meridian Bank N.A.,2026-11-24
+S0109,mfa-03.meridianbank.example,203.0.113.65,443,Customer Identity,Amazon load balancer,Meridian Bank N.A.,2026-11-25
+S0110,mfa-04.meridianbank.example,203.0.113.66,443,Customer Identity,Amazon load balancer,Meridian Bank N.A.,2026-11-28
+S0111,ID-05.MERIDIANBANK.EXAMPLE,203.0.113.67,"80,443",Sign in,nginx 1.25,Meridian Bank N.A.,2026-11-24
+S0112,vpn.meridianbank.example,198.51.100.49,443,VPN login,nginx 1.24,Meridian Bank N.A.,2026-11-25
+S0113,remote.meridianbank.example,198.51.100.50,443,Remote access login,nginx 1.24,Meridian Bank N.A.,2026-11-28
+S0114,citrix.meridianbank.example,198.51.100.51,443,Gateway login,nginx 1.24,Meridian Bank N.A.,2026-11-29
+S0115,vpn-01.meridianbank.example,198.51.100.52,443,VPN login,nginx 1.24,Meridian Bank N.A.,2026-11-30
+S0116,remote-02.meridianbank.example,198.51.100.53,443,Remote access login,IIS 10.0,Meridian Bank N.A.,2026-11-30
+S0117,vpn-03.meridianbank.example,198.51.100.54,443,VPN login,nginx 1.24,Meridian Bank N.A.,2026-11-30
+S0118,citrix-04.meridianbank.example.,198.51.100.55,443,Gateway login,F5 BIG-IP,Meridian Bank N.A.,2026-11-29
+S0119,remote-05.meridianbank.example.,198.51.100.56,443,Remote access login,IIS 10.0,Meridian Bank N.A.,2026-11-25
+S0120,remote-06.meridianbank.example.,198.51.100.57,443,Remote access login,F5 BIG-IP,Meridian Bank N.A.,2026-11-26
+S0121,vpn-07.meridianbank.example,198.51.100.58,443,VPN login,nginx 1.24,Meridian Bank N.A.,2026-11-24
+S0122,MAIL.MERIDIANBANK.EXAMPLE,198.51.100.59,443,Webmail login,IIS 10.0,Meridian Bank N.A.,2026-11-26
+S0123,autodiscover.meridianbank.example,198.51.100.60,"80,443",Corporate Email,Apache httpd 2.4,Meridian Bank N.A.,2026-11-24
+S0124,mail-01.meridianbank.example.,198.51.100.61,443,Webmail login,nginx 1.24,Meridian Bank N.A.,2026-11-26
+S0125,mail-02.meridianbank.example,198.51.100.62,443,Webmail login,F5 BIG-IP,Meridian Bank N.A.,2026-11-26
+S0126,autodiscover-03.meridianbank.example,198.51.100.63,"80,443",Corporate Email,F5 BIG-IP,Meridian Bank N.A.,2026-11-24
+S0127,mail-04.meridianbank.example,198.51.100.64,443,Webmail login,nginx 1.24,Meridian Bank N.A.,2026-11-28
+S0128,autodiscover-05.meridianbank.example,198.51.100.65,443,Corporate Email,Apache httpd 2.4,Meridian Bank N.A.,2026-11-28
+S0129,mail-06.meridianbank.example,198.51.100.66,443,Webmail login,IIS 10.0,Meridian Bank N.A.,2026-11-25
+S0130,autodiscover-07.meridianbank.example,198.51.100.67,443,Corporate Email,IIS 10.0,Meridian Bank N.A.,2026-11-26
+S0131,build.meridianbank.example,203.0.113.68,443,Build and Release Pipeline,nginx 1.25,Meridian Bank N.A.,2026-11-24
+S0132,artifacts.meridianbank.example,203.0.113.69,443,Build and Release Pipeline,nginx 1.25,Meridian Bank N.A.,2026-11-30
+S0133,git.meridianbank.example,203.0.113.70,443,Build and Release Pipeline,Envoy proxy,Meridian Bank N.A.,2026-11-26
+S0134,BUILD-01.MERIDIANBANK.EXAMPLE,203.0.113.71,443,Build and Release Pipeline,nginx 1.25,Meridian Bank N.A.,2026-11-29
+S0135,git-02.meridianbank.example,203.0.113.72,443,Build and Release Pipeline,Node.js Express,Meridian Bank N.A.,2026-11-29
+S0136,build-03.meridianbank.example,203.0.113.73,443,Build and Release Pipeline,Node.js Express,Meridian Bank N.A.,2026-11-24
+S0137,artifacts-04.meridianbank.example,203.0.113.74,"80,443",Build and Release Pipeline,Node.js Express,Meridian Bank N.A.,2026-11-26
+S0138,artifacts-05.meridianbank.example,203.0.113.75,443,Build and Release Pipeline,Node.js Express,Meridian Bank N.A.,2026-11-29
+S0139,artifacts-06.meridianbank.example,203.0.113.76,443,Build and Release Pipeline,Envoy proxy,Meridian Bank N.A.,2026-11-26
+S0140,build-07.meridianbank.example,203.0.113.77,443,Build and Release Pipeline,Node.js Express,Meridian Bank N.A.,2026-11-29
+S0141,build-08.meridianbank.example,203.0.113.78,443,Build and Release Pipeline,Amazon load balancer,Meridian Bank N.A.,2026-11-24
+S0142,notebooks.meridianbank.example,192.0.2.24,443,Data Science Workbench,IIS 10.0,Meridian Bank N.A.,2026-11-29
+S0143,MODELS.MERIDIANBANK.EXAMPLE,192.0.2.25,"80,443",Data Science Workbench,Kestrel,Meridian Bank N.A.,2026-11-30
+S0144,models-01.meridianbank.example,192.0.2.26,443,Data Science Workbench,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0145,models-02.meridianbank.example,192.0.2.27,443,Data Science Workbench,Kestrel,Meridian Bank N.A.,2026-11-26
+S0146,models-03.meridianbank.example,192.0.2.28,"80,443",Data Science Workbench,Azure App Service,Meridian Bank N.A.,2026-11-30
+S0147,models-04.meridianbank.example,192.0.2.29,443,Data Science Workbench,Kestrel,Meridian Bank N.A.,2026-11-25
+S0148,models-05.meridianbank.example,192.0.2.30,443,Data Science Workbench,Azure App Service,Meridian Bank N.A.,2026-11-24
+S0149,notebooks-06.meridianbank.example,192.0.2.31,443,Data Science Workbench,IIS 10.0,Meridian Bank N.A.,2026-11-28
+S0150,notebooks-07.meridianbank.example,192.0.2.32,443,Data Science Workbench,Kestrel,Meridian Bank N.A.,2026-11-25
+S0151,notebooks-08.meridianbank.example,192.0.2.33,443,Data Science Workbench,nginx 1.25,Meridian Bank N.A.,2026-11-26
+S0152,help.meridianbank.example,192.0.2.34,443,Customer Support Chat,IIS 10.0,Meridian Bank N.A.,2026-11-27
+S0153,chat.meridianbank.example,192.0.2.35,443,Customer Support Chat,IIS 10.0,Meridian Bank N.A.,2026-11-28
+S0154,chat-01.meridianbank.example,192.0.2.36,443,Customer Support Chat,Azure App Service,Meridian Bank N.A.,2026-11-27
+S0155,help-02.meridianbank.example,192.0.2.37,"80,443",Customer Support Chat,nginx 1.25,Meridian Bank N.A.,2026-11-27
+S0156,help-03.meridianbank.example.,192.0.2.38,443,Customer Support Chat,Azure App Service,Meridian Bank N.A.,2026-11-24
+S0157,chat-04.meridianbank.example,192.0.2.39,443,Customer Support Chat,Kestrel,Meridian Bank N.A.,2026-11-25
+S0158,help-05.meridianbank.example,192.0.2.40,443,Customer Support Chat,Kestrel,Meridian Bank N.A.,2026-11-25
+S0159,chat-06.meridianbank.example,192.0.2.41,443,Customer Support Chat,Azure App Service,Meridian Bank N.A.,2026-11-30
+S0160,chat-07.meridianbank.example,192.0.2.42,443,Customer Support Chat,Azure App Service,Meridian Bank N.A.,2026-11-28
+S0161,www.help-08.meridianbank.example,192.0.2.43,443,Customer Support Chat,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0162,STATUS.MERIDIANBANK.EXAMPLE,203.0.113.79,443,Status Page,nginx 1.25,Meridian Bank N.A.,2026-11-29
+S0163,status-01.meridianbank.example,203.0.113.80,443,Status Page,nginx 1.25,Meridian Bank N.A.,2026-11-26
+S0164,status-02.meridianbank.example,203.0.113.81,443,Status Page,Node.js Express,Meridian Bank N.A.,2026-11-30
+S0165,status-03.meridianbank.example,203.0.113.82,443,Status Page,Node.js Express,Meridian Bank N.A.,2026-11-29
+S0166,status-04.meridianbank.example,203.0.113.83,443,Status Page,Node.js Express,Meridian Bank N.A.,2026-11-30
+S0167,portal.atlastrust.example,198.18.0.186,443,Atlas Trust client login,IIS 8.5 (end of life),Atlas Trust Company,2026-11-29
+S0168,clients.atlastrust.example,198.18.0.187,443,Client documents,IIS 8.5 (end of life),Atlas Trust Company,2026-11-24
+S0169,ftp.atlastrust.example,198.18.0.188,"21,443",File transfer,FileZilla Server 0.9 (end of life),Atlas Trust Company,2026-11-28
+S0170,vpn.atlastrust.example,198.18.0.189,443,SSL VPN login,Legacy SSL VPN,Atlas Trust Company,2026-11-28
+S0171,mail.atlastrust.example,198.18.0.190,"25,443",Outlook Web App,Exchange 2013 (end of life),Atlas Trust Company,2026-11-27
+S0172,atlastrust.example.,198.18.0.191,"80,443",Atlas Trust,WordPress 5.2,Atlas Trust Company,2026-11-27
+S0173,holiday-offers.meridianbank.example,198.18.1.192,"80,443",Holiday savings offer,WordPress 6.1,Meridian Bank N.A.,2026-11-29
+S0174,spring-promo.meridianbank.example,198.18.1.193,"80,443",Spring savings promotion,WordPress 5.8,Meridian Bank N.A.,2026-11-25
+S0175,STUDENT-OFFERS.MERIDIANBANK.EXAMPLE,198.18.1.194,443,Student account offer,Wix site,Meridian Bank N.A.,2026-11-29
+S0176,refer-a-friend.meridianbank.example,198.18.1.195,443,Refer a friend,HubSpot landing page,Meridian Bank N.A.,2026-11-29
+S0177,jenkins-test.meridianbank.example,198.18.1.196,"8080,443",Jenkins dashboard login,Jenkins 2.263 (end of life),,2026-11-25
+S0178,git-old.meridianbank.example,198.18.1.197,"22,443",GitLab sign in,GitLab 13.12 (end of life),,2026-11-27
+S0179,kibana-dev.meridianbank.example,198.18.1.198,"9200,443",Kibana,Elasticsearch 6.8 (end of life),,2026-11-24
+S0180,rates.meridianbank.example,203.0.113.84,443,Mortgage rate calculator,Amazon load balancer,Meridian Bank N.A.,2026-11-25
+S0181,merchant-sandbox.meridianpay.example,203.0.113.85,443,Merchant sandbox,nginx 1.25,Meridian Bank N.A.,2026-11-24
+S0182,rewards-beta.meridianbank.example,192.0.2.44,443,Rewards beta,Azure App Service,Meridian Bank N.A.,2026-11-26
+S0183,artifacts-mirror.meridianbank.example,203.0.113.86,"443,22",Artifact mirror,Amazon load balancer,Meridian Bank N.A.,2026-11-25
+S0184,advisor-preview.meridianbank.example,192.0.2.45,443,Advisor preview,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0185,promo-api.meridianbank.example,203.0.113.87,443,Promotions API,nginx 1.25,Meridian Bank N.A.,2026-11-26
+S0186,models-staging.meridianbank.example,192.0.2.46,"443,8080",Model serving,Kestrel,Meridian Bank N.A.,2026-11-27
+S0187,api-canary.meridianbank.example,203.0.113.88,443,API canary,Amazon load balancer,Meridian Bank N.A.,2026-11-24
+S0188,grafana.meridianbank.example,203.0.113.89,"443,3000",Grafana login,nginx 1.25,Meridian Bank N.A.,2026-11-28
+S0189,chat-test.meridianbank.example,192.0.2.47,443,Support chat test,Azure App Service,Meridian Bank N.A.,2026-11-29
+S0190,sbl-uat.meridianbank.example,203.0.113.90,443,Business loan application UAT,Envoy proxy,Meridian Bank N.A.,2026-11-25
+S0191,db-admin.meridianbank.example,203.0.113.91,"443,5432",pgAdmin login,Envoy proxy,Meridian Bank N.A.,2026-11-27
+S0192,fx-rates.meridianbank.example,192.0.2.48,443,FX rates feed,IIS 10.0,Meridian Bank N.A.,2026-11-26
+S0193,status-internal.meridianbank.example,203.0.113.92,443,Status dashboard,Node.js Express,Meridian Bank N.A.,2026-11-24

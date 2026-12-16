@@ -1,0 +1,44 @@
+[theme]
+baseRadius = "0.5rem"
+buttonRadius = "full"
+showSidebarBorder = true
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+codeFont = "monospace"
+# Status order: Dangling DNS, Shadow IT, Ownership gap, Unprotected, Managed (see docs/DESIGN.md)
+chartCategoricalColors = ["#B42318", "#B54708", "#6D3FD6", "#0B6E8A", "#6B7280", "#C9A227"]
+
+[theme.light]
+primaryColor = "#5B34C7"
+backgroundColor = "#FAF9FC"
+secondaryBackgroundColor = "#F0EDF7"
+textColor = "#221E2E"
+borderColor = "#DCD6EA"
+dataframeHeaderBackgroundColor = "#ECE7F6"
+linkColor = "#4A27B0"
+
+[theme.light.sidebar]
+backgroundColor = "#1E1838"
+secondaryBackgroundColor = "#2A2350"
+textColor = "#ECE8F7"
+borderColor = "#2F2858"
+
+[theme.dark]
+primaryColor = "#A68CFF"
+backgroundColor = "#13101F"
+secondaryBackgroundColor = "#1D1830"
+textColor = "#ECE8F7"
+borderColor = "#332B52"
+dataframeHeaderBackgroundColor = "#221C3A"
+linkColor = "#C2B0FF"
+
+[theme.dark.sidebar]
+backgroundColor = "#0D0B17"
+secondaryBackgroundColor = "#19142B"
+textColor = "#ECE8F7"
+borderColor = "#262040"
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

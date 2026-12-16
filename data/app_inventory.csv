@@ -1,0 +1,21 @@
+app_id,app_name,description,owner_team,business_unit,domains
+APP01,Online Banking,"Retail customer web banking: accounts, transfers, statements and secure login.",Digital Banking Platform,Retail Banking,online.meridianbank.example secure.meridianbank.example
+APP02,Mobile Banking API,"Backend API for the iOS and Android mobile banking apps, including beta and canary API releases.",Digital Banking Platform,Retail Banking,api.meridianbank.example m.meridianbank.example
+APP03,Card Rewards,"Credit card rewards catalog, points balance and redemption portal.",Card Services Technology,Cards,rewards.meridianbank.example
+APP04,Card Authorization Gateway,Real-time card authorization and 3-D Secure challenge pages.,Card Services Technology,Cards,3ds.meridianpay.example auth.meridianpay.example
+APP05,Merchant Payments Portal,"Merchant onboarding, settlement reports and payment links for business clients.",Payments Engineering,Payments,merchants.meridianpay.example pay.meridianpay.example
+APP06,Real-Time Payments Hub,Instant payments gateway and partner callback endpoints.,Payments Engineering,Payments,rtp.meridianpay.example
+APP07,Wealth Client Portal,"Wealth management client portal: portfolios, documents and advisor messages.",Wealth Technology,Wealth Management,wealth.meridianbank.example
+APP08,Atlas Trust Online,"Trust and estate client portal of Atlas Trust, acquired in 2025; migration to Meridian platforms in progress.",Wealth Technology,Wealth Management,atlastrust.example portal.atlastrust.example clients.atlastrust.example
+APP09,Mortgage Origination,"Mortgage applications, document upload and broker portal.",Lending Technology,Lending,mortgage.meridianbank.example brokers.meridianbank.example
+APP10,Small Business Lending,"Small business loan applications, UAT and decisioning for business lending.",Lending Technology,Lending,sbl.meridianbank.example
+APP11,Campaign Microsites,"Marketing campaign landing pages, promotions and seasonal offer sites.",Marketing Technology,Marketing,offers.meridianbank.example promo.meridianbank.example
+APP12,Corporate Website,"Public website: products, branch locator, careers and investor relations.",Marketing Technology,Marketing,meridianbank.example careers.meridianbank.example investors.meridianbank.example
+APP13,Treasury Management,"Corporate treasury: cash positioning, wires, FX rates feeds and FX trading for commercial clients.",Treasury Systems,Commercial Banking,treasury.meridianbank.example
+APP14,Customer Identity,"Single sign-on, multi-factor authentication and customer identity service.",Enterprise Identity,Technology,id.meridianbank.example sso.meridianbank.example
+APP15,Workforce Remote Access,Employee VPN and remote desktop gateway.,Corporate IT,Technology,vpn.meridianbank.example remote.meridianbank.example
+APP16,Corporate Email,"Employee email, calendar and webmail.",Corporate IT,Technology,mail.meridianbank.example
+APP17,Build and Release Pipeline,"CI/CD build servers (Jenkins), artifact repository and Git code review for engineering teams.",Developer Platform,Technology,build.meridianbank.example artifacts.meridianbank.example
+APP18,Data Science Workbench,"Notebooks, model-serving endpoints and PostgreSQL analytics databases (pgAdmin) for data science teams.",Data Platform,Technology,notebooks.meridianbank.example
+APP19,Customer Support Chat,"Customer chat, co-browse and support knowledge base.",Customer Support Technology,Retail Banking,help.meridianbank.example chat.meridianbank.example
+APP20,Status Page,"Public service status, internal status dashboards, Grafana monitoring and Kibana / Elasticsearch logs.",Site Reliability,Technology,status.meridianbank.example

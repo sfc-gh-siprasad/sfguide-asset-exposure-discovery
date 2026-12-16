@@ -1,0 +1,167 @@
+ci_id,hostname,ip,business_service,owner_team,environment,status
+C0001,online.meridianbank.example,203.0.113.10,Online Banking,Digital Banking Platform,Production,Operational
+C0002,secure.meridianbank.example,203.0.113.11,Online Banking,Digital Banking Platform,Production,Operational
+C0003,static.meridianbank.example,203.0.113.12,Online Banking,Digital Banking Platform,Production,Operational
+C0004,login.meridianbank.example,203.0.113.13,Online Banking,Digital Banking Platform,Production,Operational
+C0005,login-01.meridianbank.example,203.0.113.14,Online Banking,Digital Banking Platform,Production,Operational
+C0006,secure-02.meridianbank.example,203.0.113.15,Online Banking,Digital Banking Platform,Production,Operational
+C0007,login-03.meridianbank.example,203.0.113.16,Online Banking,Digital Banking Platform,Production,Operational
+C0008,api.meridianbank.example,203.0.113.17,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0009,m.meridianbank.example,203.0.113.18,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0010,push.meridianbank.example,203.0.113.19,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0011,api-gw.meridianbank.example,203.0.113.20,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0012,api-gw-01.meridianbank.example,203.0.113.21,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0013,api-02.meridianbank.example,203.0.113.22,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0014,push-03.meridianbank.example,203.0.113.23,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0015,m-04.meridianbank.example,203.0.113.24,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0016,m-05.meridianbank.example,203.0.113.25,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0017,api-gw-06.meridianbank.example,203.0.113.26,Mobile Banking API,Digital Banking Platform,Production,Operational
+C0018,rewards.meridianbank.example,192.0.2.10,Card Rewards,Card Services Technology,Production,Operational
+C0019,rewards-api.meridianbank.example,192.0.2.11,Card Rewards,Card Services Technology,Production,Operational
+C0020,redeem-prod.corp.internal,192.0.2.12,Card Rewards,Card Services Technology,Production,Operational
+C0021,rewards-01-prod.corp.internal,192.0.2.13,Card Rewards,Card Services Technology,Production,Operational
+C0022,rewards-api-02-prod.corp.internal,192.0.2.14,Card Rewards,Card Services Technology,Production,Operational
+C0023,redeem-03-prod.corp.internal,192.0.2.15,Card Rewards,Card Services Technology,Production,Operational
+C0024,rewards-api-04-prod.corp.internal,192.0.2.16,Card Rewards,Card Services Technology,Production,Operational
+C0025,3ds-prod.corp.internal,198.51.100.10,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0026,auth-prod.corp.internal,198.51.100.11,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0027,acs-prod.corp.internal,198.51.100.12,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0028,acs-01.meridianpay.example,198.51.100.13,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0029,acs-02.meridianpay.example,198.51.100.14,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0030,3ds-03.meridianpay.example,198.51.100.15,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0031,acs-04.meridianpay.example,198.51.100.16,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0032,3ds-05.meridianpay.example,198.51.100.17,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0033,auth-06.meridianpay.example,198.51.100.18,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0034,acs-07.meridianpay.example,198.51.100.19,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0035,acs-08.meridianpay.example,198.51.100.20,Card Authorization Gateway,Card Services Technology,Production,Operational
+C0036,merchants.meridianpay.example,203.0.113.27,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0037,pay.meridianpay.example,203.0.113.28,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0038,checkout.meridianpay.example,203.0.113.29,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0039,links.meridianpay.example,203.0.113.30,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0040,pay-01.meridianpay.example,203.0.113.31,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0041,links-02.meridianpay.example,203.0.113.32,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0042,checkout-03.meridianpay.example,203.0.113.33,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0043,pay-04.meridianpay.example,203.0.113.34,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0044,links-05.meridianpay.example,203.0.113.35,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0045,merchants-06.meridianpay.example,203.0.113.36,Merchant Payments Portal,Payments Engineering,Production,Operational
+C0046,rtp.meridianpay.example,198.51.100.21,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0047,rtp-callback.meridianpay.example,198.51.100.22,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0048,partners.meridianpay.example,198.51.100.23,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0049,rtp-callback-01.meridianpay.example,198.51.100.24,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0050,rtp-02.meridianpay.example,198.51.100.25,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0051,partners-03.meridianpay.example,198.51.100.26,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0052,rtp-callback-04.meridianpay.example,198.51.100.27,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0053,rtp-05.meridianpay.example,198.51.100.28,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0054,partners-06.meridianpay.example,198.51.100.29,Real-Time Payments Hub,Payments Engineering,Production,Operational
+C0055,wealth.meridianbank.example,192.0.2.17,Wealth Client Portal,Wealth Technology,Production,Operational
+C0056,advisor.meridianbank.example,192.0.2.18,Wealth Client Portal,Wealth Technology,Production,Operational
+C0057,docs-wealth.meridianbank.example,192.0.2.19,Wealth Client Portal,Wealth Technology,Production,Operational
+C0058,advisor-01.meridianbank.example,192.0.2.20,Wealth Client Portal,Wealth Technology,Production,Operational
+C0059,docs-wealth-02.meridianbank.example,192.0.2.21,Wealth Client Portal,Wealth Technology,Production,Operational
+C0060,wealth-03.meridianbank.example,192.0.2.22,Wealth Client Portal,Wealth Technology,Production,Operational
+C0061,docs-wealth-04.meridianbank.example,192.0.2.23,Wealth Client Portal,Wealth Technology,Production,Operational
+C0062,mortgage.meridianbank.example,203.0.113.37,Mortgage Origination,Lending Technology,Production,Operational
+C0063,brokers.meridianbank.example,203.0.113.38,Mortgage Origination,Lending Technology,Production,Operational
+C0064,upload.meridianbank.example,203.0.113.39,Mortgage Origination,Lending Technology,Production,Operational
+C0065,upload-01.meridianbank.example,203.0.113.40,Mortgage Origination,Lending Technology,Production,Operational
+C0066,brokers-02.meridianbank.example,203.0.113.41,Mortgage Origination,Lending Technology,Production,Operational
+C0067,upload-03.meridianbank.example,203.0.113.42,Mortgage Origination,Lending Technology,Production,Operational
+C0068,upload-04.meridianbank.example,203.0.113.43,Mortgage Origination,Lending Technology,Production,Operational
+C0069,mortgage-05.meridianbank.example,203.0.113.44,Mortgage Origination,Lending Technology,Production,Operational
+C0070,brokers-06.meridianbank.example,203.0.113.45,Mortgage Origination,Lending Technology,Production,Operational
+C0071,sbl.meridianbank.example,203.0.113.46,Small Business Lending,Lending Technology,Production,Operational
+C0072,sbl-api.meridianbank.example,203.0.113.47,Small Business Lending,Lending Technology,Production,Operational
+C0073,sbl-01.meridianbank.example,203.0.113.48,Small Business Lending,Lending Technology,Production,Operational
+C0074,sbl-02.meridianbank.example,203.0.113.49,Small Business Lending,Lending Technology,Production,Operational
+C0075,sbl-api-03.meridianbank.example,203.0.113.50,Small Business Lending,Lending Technology,Production,Operational
+C0076,offers.meridianbank.example,203.0.113.51,Campaign Microsites,Marketing Technology,Production,Operational
+C0077,promo.meridianbank.example,203.0.113.52,Campaign Microsites,Marketing Technology,Production,Operational
+C0078,promo-01.meridianbank.example,203.0.113.53,Campaign Microsites,Marketing Technology,Production,Operational
+C0079,offers-02.meridianbank.example,203.0.113.54,Campaign Microsites,Marketing Technology,Production,Operational
+C0080,offers-03.meridianbank.example,203.0.113.55,Campaign Microsites,Marketing Technology,Production,Operational
+C0081,promo-04.meridianbank.example,203.0.113.56,Campaign Microsites,Marketing Technology,Production,Operational
+C0082,promo-05-prod.corp.internal,203.0.113.57,Campaign Microsites,Marketing Technology,Production,Operational
+C0083,promo-06.meridianbank.example,203.0.113.58,Campaign Microsites,Marketing Technology,Production,Operational
+C0084,promo-07-prod.corp.internal,203.0.113.59,Campaign Microsites,Marketing Technology,Production,Operational
+C0085,careers.meridianbank.example,198.51.100.30,Corporate Website,Marketing Technology,Production,Operational
+C0086,investors.meridianbank.example,198.51.100.31,Corporate Website,Marketing Technology,Production,Operational
+C0087,branches-prod.corp.internal,198.51.100.32,Corporate Website,Marketing Technology,Production,Operational
+C0088,investors-01.meridianbank.example,198.51.100.33,Corporate Website,Marketing Technology,Production,Operational
+C0089,careers-02.meridianbank.example,198.51.100.34,Corporate Website,Marketing Technology,Production,Operational
+C0090,investors-03.meridianbank.example,198.51.100.35,Corporate Website,Marketing Technology,Production,Operational
+C0091,investors-04.meridianbank.example,198.51.100.36,Corporate Website,Marketing Technology,Production,Operational
+C0092,careers-05.meridianbank.example,198.51.100.37,Corporate Website,Marketing Technology,Production,Operational
+C0093,investors-06.meridianbank.example,198.51.100.38,Corporate Website,Marketing Technology,Production,Operational
+C0094,meridianbank-prod.corp.internal,198.51.100.39,Corporate Website,Marketing Technology,Production,Operational
+C0095,treasury.meridianbank.example,198.51.100.40,Treasury Management,Treasury Systems,Production,Operational
+C0096,wires.meridianbank.example,198.51.100.41,Treasury Management,Treasury Systems,Production,Operational
+C0097,fx.meridianbank.example,198.51.100.42,Treasury Management,Treasury Systems,Production,Operational
+C0098,treasury-01.meridianbank.example,198.51.100.43,Treasury Management,Treasury Systems,Production,Operational
+C0099,fx-02.meridianbank.example,198.51.100.44,Treasury Management,Treasury Systems,Production,Operational
+C0100,wires-03.meridianbank.example,198.51.100.45,Treasury Management,Treasury Systems,Production,Operational
+C0101,fx-04.meridianbank.example,198.51.100.46,Treasury Management,Treasury Systems,Production,Operational
+C0102,fx-05.meridianbank.example,198.51.100.47,Treasury Management,Treasury Systems,Production,Operational
+C0103,fx-06.meridianbank.example,198.51.100.48,Treasury Management,Treasury Systems,Production,Operational
+C0104,id.meridianbank.example,203.0.113.60,Customer Identity,Enterprise Identity,Production,Operational
+C0105,sso.meridianbank.example,203.0.113.61,Customer Identity,Enterprise Identity,Production,Operational
+C0106,mfa.meridianbank.example,203.0.113.62,Customer Identity,Enterprise Identity,Production,Operational
+C0107,sso-01.meridianbank.example,203.0.113.63,Customer Identity,Enterprise Identity,Production,Operational
+C0108,sso-02.meridianbank.example,203.0.113.64,Customer Identity,Enterprise Identity,Production,Operational
+C0109,mfa-03.meridianbank.example,203.0.113.65,Customer Identity,Enterprise Identity,Production,Operational
+C0110,mfa-04.meridianbank.example,203.0.113.66,Customer Identity,Enterprise Identity,Production,Operational
+C0111,id-05.meridianbank.example,203.0.113.67,Customer Identity,Enterprise Identity,Production,Operational
+C0112,vpn.meridianbank.example,198.51.100.49,Workforce Remote Access,Corporate IT,Production,Operational
+C0113,remote.meridianbank.example,198.51.100.50,Workforce Remote Access,Corporate IT,Production,Operational
+C0114,citrix-prod.corp.internal,198.51.100.51,Workforce Remote Access,Corporate IT,Production,Operational
+C0115,vpn-01.meridianbank.example,198.51.100.52,Workforce Remote Access,Corporate IT,Production,Operational
+C0116,remote-02.meridianbank.example,198.51.100.53,Workforce Remote Access,Corporate IT,Production,Operational
+C0117,vpn-03.meridianbank.example,198.51.100.54,Workforce Remote Access,Corporate IT,Production,Operational
+C0118,citrix-04.meridianbank.example,198.51.100.55,Workforce Remote Access,Corporate IT,Production,Operational
+C0119,remote-05.meridianbank.example,198.51.100.56,Workforce Remote Access,Corporate IT,Production,Operational
+C0120,remote-06.meridianbank.example,198.51.100.57,Workforce Remote Access,Corporate IT,Production,Operational
+C0121,vpn-07.meridianbank.example,198.51.100.58,Workforce Remote Access,Corporate IT,Production,Operational
+C0122,mail-prod.corp.internal,198.51.100.59,Corporate Email,Corporate IT,Production,Operational
+C0123,autodiscover.meridianbank.example,198.51.100.60,Corporate Email,Corporate IT,Production,Operational
+C0124,mail-01.meridianbank.example,198.51.100.61,Corporate Email,Corporate IT,Production,Operational
+C0125,mail-02.meridianbank.example,198.51.100.62,Corporate Email,Corporate IT,Production,Operational
+C0126,autodiscover-03.meridianbank.example,198.51.100.63,Corporate Email,Corporate IT,Production,Operational
+C0127,mail-04.meridianbank.example,198.51.100.64,Corporate Email,Corporate IT,Production,Operational
+C0128,autodiscover-05.meridianbank.example,198.51.100.65,Corporate Email,Corporate IT,Production,Operational
+C0129,mail-06.meridianbank.example,198.51.100.66,Corporate Email,Corporate IT,Production,Operational
+C0130,autodiscover-07.meridianbank.example,198.51.100.67,Corporate Email,Corporate IT,Production,Operational
+C0131,build.meridianbank.example,203.0.113.68,Build and Release Pipeline,Developer Platform,Production,Operational
+C0132,artifacts.meridianbank.example,203.0.113.69,Build and Release Pipeline,Developer Platform,Production,Operational
+C0133,git.meridianbank.example,203.0.113.70,Build and Release Pipeline,Developer Platform,Production,Operational
+C0134,build-01.meridianbank.example,203.0.113.71,Build and Release Pipeline,Developer Platform,Production,Operational
+C0135,git-02.meridianbank.example,203.0.113.72,Build and Release Pipeline,Developer Platform,Production,Operational
+C0136,build-03.meridianbank.example,203.0.113.73,Build and Release Pipeline,Developer Platform,Production,Operational
+C0137,artifacts-04.meridianbank.example,203.0.113.74,Build and Release Pipeline,Developer Platform,Production,Operational
+C0138,artifacts-05.meridianbank.example,203.0.113.75,Build and Release Pipeline,Developer Platform,Production,Operational
+C0139,artifacts-06.meridianbank.example,203.0.113.76,Build and Release Pipeline,Developer Platform,Production,Operational
+C0140,build-07.meridianbank.example,203.0.113.77,Build and Release Pipeline,Developer Platform,Production,Operational
+C0141,build-08.meridianbank.example,203.0.113.78,Build and Release Pipeline,Developer Platform,Production,Operational
+C0142,notebooks.meridianbank.example,192.0.2.24,Data Science Workbench,Data Platform,Production,Operational
+C0143,models.meridianbank.example,192.0.2.25,Data Science Workbench,Data Platform,Production,Operational
+C0144,models-01.meridianbank.example,192.0.2.26,Data Science Workbench,Data Platform,Production,Operational
+C0145,models-02.meridianbank.example,192.0.2.27,Data Science Workbench,Data Platform,Production,Operational
+C0146,models-03.meridianbank.example,192.0.2.28,Data Science Workbench,Data Platform,Production,Operational
+C0147,models-04.meridianbank.example,192.0.2.29,Data Science Workbench,Data Platform,Production,Operational
+C0148,models-05.meridianbank.example,192.0.2.30,Data Science Workbench,Data Platform,Production,Operational
+C0149,notebooks-06.meridianbank.example,192.0.2.31,Data Science Workbench,Data Platform,Production,Operational
+C0150,notebooks-07.meridianbank.example,192.0.2.32,Data Science Workbench,Data Platform,Production,Operational
+C0151,notebooks-08.meridianbank.example,192.0.2.33,Data Science Workbench,Data Platform,Production,Operational
+C0152,help.meridianbank.example,192.0.2.34,Customer Support Chat,Customer Support Technology,Production,Operational
+C0153,chat.meridianbank.example,192.0.2.35,Customer Support Chat,Customer Support Technology,Production,Operational
+C0154,chat-01-prod.corp.internal,192.0.2.36,Customer Support Chat,Customer Support Technology,Production,Operational
+C0155,help-02.meridianbank.example,192.0.2.37,Customer Support Chat,Customer Support Technology,Production,Operational
+C0156,help-03.meridianbank.example,192.0.2.38,Customer Support Chat,Customer Support Technology,Production,Operational
+C0157,chat-04.meridianbank.example,192.0.2.39,Customer Support Chat,Customer Support Technology,Production,Operational
+C0158,help-05.meridianbank.example,192.0.2.40,Customer Support Chat,Customer Support Technology,Production,Operational
+C0159,chat-06.meridianbank.example,192.0.2.41,Customer Support Chat,Customer Support Technology,Production,Operational
+C0160,chat-07.meridianbank.example,192.0.2.42,Customer Support Chat,Customer Support Technology,Production,Operational
+C0161,help-08.meridianbank.example,192.0.2.43,Customer Support Chat,Customer Support Technology,Production,Operational
+C0162,status.meridianbank.example,203.0.113.79,Status Page,Site Reliability,Production,Operational
+C0163,status-01.meridianbank.example,203.0.113.80,Status Page,Site Reliability,Production,Operational
+C0164,status-02.meridianbank.example,203.0.113.81,Status Page,Site Reliability,Production,Operational
+C0165,status-03.meridianbank.example,203.0.113.82,Status Page,Site Reliability,Production,Operational
+C0166,status-04.meridianbank.example,203.0.113.83,Status Page,Site Reliability,Production,Operational

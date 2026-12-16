@@ -1,0 +1,38 @@
+/* Landing page. Shares the app's "radar" identity: violet instrument panel, amber blips, status colors by urgency. */
+:root{--bg:#FAF9FC;--panel:#FFFFFF;--fg:#221E2E;--muted:#5C566E;--border:#DCD6EA;--primary:#5B34C7;--amber:#8A6100;
+  --hero:#1E1838;--hero-fg:#ECE8F7;--hero-muted:#C3BBDD;
+  font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#13101F;--panel:#1A1629;--fg:#ECE8F7;--muted:#B0A8C8;--border:#332B52;
+  --primary:#A68CFF;--amber:#F2C94C;--hero:#0D0B17}}
+*{box-sizing:border-box}
+body{margin:0;color:var(--fg);line-height:1.55;font-size:16px;background:var(--bg)}
+a{color:var(--primary)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.hero{background:var(--hero);color:var(--hero-fg);padding:30px 0 34px;
+  background-image:radial-gradient(circle at 85% 20%,rgba(166,140,255,.22),transparent 45%),
+    repeating-radial-gradient(circle at 85% 20%,rgba(236,232,247,.06) 0 1px,transparent 1px 46px)}
+.hero a{color:#CDBFFF}
+.hero img{width:260px;height:auto;display:block;margin-bottom:26px}
+.eyebrow{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#F2C94C;margin:0 0 8px}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.12;margin:0 0 14px;max-width:22ch;letter-spacing:-.015em}
+.lead{font-size:17px;max-width:74ch;color:var(--hero-muted)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.btn{display:inline-block;padding:10px 18px;border-radius:999px;font-weight:600;text-decoration:none;background:#F2C94C;color:#1E1838}
+.hero .btn{color:#1E1838}
+.btn.ghost{background:transparent;border:1px solid #CDBFFF}
+.hero .btn.ghost{color:#ECE8F7}
+.disclaimer{font-size:13px;color:var(--hero-muted);border-left:3px solid #F2C94C;padding-left:10px;max-width:80ch}
+.facts-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font-size:13px}
+.facts-row span{border:1px solid rgba(236,232,247,.25);border-radius:999px;padding:3px 11px;color:var(--hero-muted)}
+main{padding:24px 0 20px}
+h2{font-size:24px;margin:34px 0 10px}
+figure{margin:0 0 30px}
+figure img{width:100%;height:auto;border:1px solid var(--border);border-radius:12px;display:block;background:var(--panel)}
+figcaption{font-size:14px;color:var(--muted);margin-top:8px}
+.steps{padding-left:20px}
+.steps li{margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.cards div{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px 14px;font-size:14px}
+.cards strong{display:block;margin-bottom:4px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.9em}
+footer{border-top:1px solid var(--border);color:var(--muted);font-size:13px;padding:18px 0 30px}

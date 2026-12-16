@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Asset Exposure Discovery">
+  <rect width="32" height="32" rx="8" fill="#5B34C7"/>
+  <circle cx="16" cy="16" r="10" fill="none" stroke="#ECE8F7" stroke-width="1.6" opacity="0.55"/>
+  <circle cx="16" cy="16" r="5.5" fill="none" stroke="#ECE8F7" stroke-width="1.6" opacity="0.8"/>
+  <path d="M16 16 L24.5 9.5" stroke="#F2C94C" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="22.5" cy="20.5" r="2.2" fill="#F2C94C"/>
+  <circle cx="16" cy="16" r="1.6" fill="#ECE8F7"/>
+</svg>

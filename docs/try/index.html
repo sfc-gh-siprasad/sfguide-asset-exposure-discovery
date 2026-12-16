@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Try Asset Exposure Discovery | sample data</title>
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="try.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <img src="wordmark.svg" width="252" height="32" alt="Asset Exposure Discovery">
+    <nav aria-label="Pages">
+      <button class="nav active" data-page="overview">Exposure overview</button>
+      <button class="nav" data-page="queue">Gap queue</button>
+      <button class="nav" data-page="detail">Asset detail</button>
+    </nav>
+    <p class="note">Hosted example on synthetic data. No Snowflake account needed. Illustrative logic, not production, security, or compliance advice. Not an official Snowflake product.</p>
+    <p class="note"><a href="../">About this example</a> · <a href="https://github.com/sfc-gh-siprasad/sfguide-asset-exposure-discovery">Code</a></p>
+  </aside>
+  <main>
+    <div class="top">
+      <div><h1 id="title">Exposure overview</h1><p class="sub" id="subtitle"></p></div>
+      <div class="switch" role="group" aria-label="Data mode"><span class="on">Sample</span><a class="off" href="https://github.com/sfc-gh-siprasad/sfguide-asset-exposure-discovery#live-mode" title="Live mode runs the Streamlit app against Snowflake: see the README">Live</a></div>
+    </div>
+    <span class="badge">Sample data</span>
+
+    <section id="overview" class="page" aria-labelledby="title">
+      <div class="kpis" id="kpis"></div>
+      <div class="grid">
+        <div class="card"><h2>Gaps by business unit</h2>
+          <p class="sub">Unattributed means no inventory record names an owner, so the gap belongs to nobody yet.</p>
+          <div class="chart" id="chart-bu"></div><div class="legend" id="legend"></div></div>
+        <div class="card"><h2>Coverage status</h2><p class="sub">Most urgent first. Each asset has exactly one status.</p>
+          <ul class="status-list" id="status-list"></ul></div>
+      </div>
+      <div class="card"><h2>Which sources see each gap</h2>
+        <p class="sub">Share of assets in each status that each source knows about. Gaps hide where sources don't overlap.</p>
+        <div class="scroll"><table id="coverage"></table></div></div>
+      <div class="card"><h2>Most urgent gaps</h2><div class="scroll"><table id="top"></table></div></div>
+    </section>
+
+    <section id="queue" class="page" hidden aria-labelledby="title">
+      <div class="filters">
+        <div><label class="lbl" for="f-status">Status</label><select id="f-status"><option value="">All gaps</option></select></div>
+        <div><label class="lbl" for="f-hosting">Hosting</label><select id="f-hosting"><option value="">All</option></select></div>
+        <div><label class="lbl" for="f-search">Search hostnames</label><input id="f-search" type="search" placeholder="e.g. promo"></div>
+      </div>
+      <div class="kpis" id="q-kpis"></div>
+      <p class="sr-only" id="q-status" aria-live="polite"></p>
+      <div class="card"><span class="badge muted">In Snowflake: the EXPOSURE_INVENTORY dynamic table</span>
+        <div class="scroll tall"><table id="q-table"></table></div>
+        <p class="sub">Select a hostname to open its evidence trail and owner suggestion.</p></div>
+    </section>
+
+    <section id="detail" class="page" hidden aria-labelledby="title">
+      <div class="filters"><div class="grow"><label class="lbl" for="pick-asset">Asset</label><select id="pick-asset"></select></div></div>
+      <div class="kpis" id="d-kpis"></div>
+      <p id="d-help" class="help"></p>
+      <div class="grid">
+        <div>
+          <div class="card"><h2>Evidence trail</h2><span class="badge muted">In Snowflake: matched in EXPOSURE_INVENTORY</span>
+            <div class="scroll"><table id="trail"></table></div></div>
+          <div class="card"><h2>Why this severity</h2><div class="scroll"><table id="parts"></table></div></div>
+        </div>
+        <div>
+          <div class="card" id="owner-card"><h2 id="owner-h">Suggested owner</h2>
+            <button class="btn" id="suggest">Suggest an owner</button>
+            <ul class="steps-list" id="s-steps" hidden></ul>
+            <div id="suggestion" aria-live="polite"></div>
+            <p class="sub" id="s-hint">Ranks the application inventory against this asset's evidence, then picks the most likely owning team and says what they should do next.</p></div>
+          <div class="card"><h2>Record a decision</h2>
+            <fieldset class="radios"><legend class="lbl">Decision</legend>
+              <label><input type="radio" name="decision" value="Accept" checked> Accept</label>
+              <label><input type="radio" name="decision" value="Reassign"> Reassign</label>
+              <label><input type="radio" name="decision" value="Dismiss"> Dismiss</label></fieldset>
+            <label class="lbl" for="d-team">Owner team</label><select id="d-team"></select>
+            <label class="lbl" for="d-note">Analyst note</label><textarea id="d-note" placeholder="e.g. Confirmed with the team lead; ticket raised to add it to the inventory"></textarea>
+            <p><button class="btn ghost" id="record">Record decision</button></p>
+            <div id="recorded" aria-live="polite"></div></div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
