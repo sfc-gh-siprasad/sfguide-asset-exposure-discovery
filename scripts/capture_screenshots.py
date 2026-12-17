@@ -50,7 +50,7 @@ def shoot(page, name):
     png = page.screenshot(type="png")
     (OUT / f"{name}.png").write_bytes(png)
     Image.open(io.BytesIO(png)).convert("RGB").resize((960, 600), Image.LANCZOS).save(
-        CARD / f"{name}.jpg", "JPEG", quality=82, optimize=True)
+        CARD / f"{name}.jpg", "JPEG", quality=78, optimize=True)
 
 
 def pick_asset(page, host):

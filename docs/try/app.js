@@ -75,9 +75,15 @@
       .sort(function (a, b) { return b.t - a.t || (a.u < b.u ? -1 : 1); });
     // Draw at the container's real width so the 12px labels stay 12px on a phone (no viewBox scaling).
     var c = document.getElementById("chart-bu");
-    var W = Math.max(280, Math.floor(c.clientWidth || 560)), rowH = 30, L = Math.min(150, Math.round(W * 0.36)), max = units[0].t, st = D.statuses.slice(0, 4);
+    var W = Math.max(280, Math.floor(c.clientWidth || 560)), rowH = 30, max = units[0].t, st = D.statuses.slice(0, 4);
     var desc = units.map(function (x) { return x.u + " " + x.t; }).join(", ");
     var s = svg("svg", { viewBox: "0 0 " + W + " " + (units.length * rowH + 8), width: W, height: units.length * rowH + 8, role: "img", "aria-label": "Assets with a gap by business unit: " + desc });
+    c.textContent = ""; c.appendChild(s);
+    // Size the label column from the longest label as rendered, so no name is clipped at any width.
+    var labels = units.map(function (x) { var t = svg("text", { x: 0, y: 0 }); t.textContent = x.u; s.appendChild(t); return t; });
+    var longest = Math.max.apply(null, labels.map(function (t) { return t.getComputedTextLength(); }));
+    labels.forEach(function (t) { s.removeChild(t); });
+    var L = Math.ceil(longest) + 14;
     units.forEach(function (x, i) {
       var y = 4 + i * rowH, off = L;
       var t = svg("text", { x: L - 8, y: y + 18, "text-anchor": "end" }); t.textContent = x.u; s.appendChild(t);
@@ -89,7 +95,6 @@
       });
       var n2 = svg("text", { x: off + 6, y: y + 18 }); n2.textContent = x.t; s.appendChild(n2);
     });
-    c.textContent = ""; c.appendChild(s);
     var lg = document.getElementById("legend"); lg.textContent = "";
     st.forEach(function (stat) { var sp = el("span"); var i = el("i"); i.style.background = COLOR[stat]; sp.appendChild(i); sp.appendChild(document.createTextNode(stat)); lg.appendChild(sp); });
     var ul = document.getElementById("status-list"); ul.textContent = "";

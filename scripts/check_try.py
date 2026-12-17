@@ -135,5 +135,19 @@ with sync_playwright() as p:
             second = pg.evaluate("document.activeElement.className + ' ' + document.activeElement.tagName")
             check("nav" in first or "nav" in second, f"[390px] the first Tabs reach the navigation on /{page} ({first}; {second})")
         pg.close()
+    # Every chart label and count must sit fully inside its SVG (text-anchor="end" labels can run off the left).
+    for width in (320, 360, 375, 390, 414, 768, 1440):
+        cx = b.new_context(viewport={"width": width, "height": 900})
+        pg = cx.new_page()
+        pg.goto(f"{URL}/try/")
+        pg.wait_for_timeout(400)
+        clipped = pg.evaluate("""() => [...document.querySelectorAll('.chart svg')].flatMap(svg => {
+            const box = svg.getBoundingClientRect();
+            return [...svg.querySelectorAll('text')].map(t => [t.textContent, t.getBoundingClientRect()])
+              .filter(([, r]) => r.left < box.left - 0.5 || r.right > box.right + 0.5)
+              .map(([s, r]) => s + ' by ' + Math.round(Math.max(box.left - r.left, r.right - box.right)) + 'px');
+          })""")
+        check(not clipped, f"[{width}px] no chart label clipped by the SVG edge {clipped[:3]}")
+        cx.close()
     b.close()
 print("PROBLEMS:", problems or "none")

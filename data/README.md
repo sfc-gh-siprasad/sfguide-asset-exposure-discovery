@@ -1,6 +1,6 @@
 # Synthetic data
 
-Everything here is invented for a fictional bank, Meridian Bank, and Atlas Trust, a company it acquired. Domains use the reserved `.example` top-level domain and IP addresses use the documentation ranges `192.0.2.0/24`, `198.51.100.0/24` and `203.0.113.0/24` (RFC 5737), so nothing resolves to a real system.
+Everything here is invented for a fictional bank, Meridian Bank, and Atlas Trust, a company it acquired. Domains use the reserved `.example` top-level domain and IP addresses use the documentation ranges `192.0.2.0/24`, `198.51.100.0/24` and `203.0.113.0/24` (RFC 5737), so nothing resolves to a real system. Meridian's own hosts use `198.51.100.0/24` (data center), `203.0.113.0/24` (AWS) and `192.0.2.10-229` (Azure); the third-party hosts in stories 1 and 2 use `192.0.2.230-254`.
 
 `scripts/generate_data.py` writes the CSV files here and the data section of `sql/setup.sql` (between the `GENERATED DATA` markers). It uses a fixed seed (`20261216`), so every run produces the same data and the screenshots match what you get.
 
