@@ -71,7 +71,10 @@ All in one database, removed by `sql/cleanup.sql`:
 
 ## Expected cost and time
 
-COST_AND_TIME_PLACEHOLDER
+- **Setup:** about 30 seconds of run time (32 s the first time, 23 s for a re-run, measured on AWS US East 2), plus a few minutes to read along.
+- **Warehouse:** about 0.04 credits for setup, a re-run and a click-through of every screen, measured on the XSMALL `EXPOSURE_WH`. It suspends after 60 seconds idle. The dynamic table refreshes only when its sources change.
+- **Cortex AI:** at setup, AI_EMBED embeds 20 applications and 34 assets, and AI_COMPLETE writes 34 short structured suggestions (a few hundred tokens each). Each **Ask Cortex again** click is one more of each (3 to 4 seconds in testing). See the [consumption table](https://www.snowflake.com/legal-files/CreditConsumptionTable.pdf) for current rates.
+- **Cleanup:** `sql/cleanup.sql` removes everything in a few seconds.
 
 ## Known limitations
 
