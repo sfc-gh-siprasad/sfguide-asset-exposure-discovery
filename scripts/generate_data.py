@@ -64,7 +64,9 @@ TITLES = {"login": "Sign in", "secure": "Secure sign in", "sso": "Sign in", "id"
           "remote": "Remote access login", "citrix": "Gateway login", "mail": "Webmail login"}
 ip_pools = {"Data center": iter(f"198.51.100.{i}" for i in range(10, 250)),
             "AWS": iter(f"203.0.113.{i}" for i in range(10, 250)),
-            "Azure": iter(f"192.0.2.{i}" for i in range(10, 250))}
+            "Azure": iter(f"192.0.2.{i}" for i in range(10, 230))}
+# Third-party hosting outside Meridian's ranges (acquired company, marketing microsites, test servers).
+third_party = iter(f"192.0.2.{i}" for i in range(230, 255))
 scan, dns, waf, cloud, cmdb = [], [], [], [], []
 _n = {"S": 0, "D": 0, "W": 0, "R": 0, "C": 0}
 AS_OF = "2026-12-01"
@@ -152,7 +154,7 @@ def planted():
                                   ("mail", [25, 443], "Outlook Web App", "Exchange 2013 (end of life)"),
                                   ("www", [80, 443], "Atlas Trust", "WordPress 5.2")]:
         h = ATLAS if p == "www" else f"{p}.{ATLAS}"
-        ip = f"198.18.0.{len(scan) % 200 + 20}"  # a hosting provider outside Meridian's ranges
+        ip = next(third_party)
         add_scan(h, ip, ports, title, tech, cert_org="Atlas Trust Company")
         add_dns(h, "A", ip)
     # Story 2: marketing microsites on a third-party host, and forgotten engineering test servers.
@@ -163,7 +165,7 @@ def planted():
                                        (f"jenkins-test.{BANK}", [8080, 443], "Jenkins dashboard login", "Jenkins 2.263 (end of life)", ""),
                                        (f"git-old.{BANK}", [22, 443], "GitLab sign in", "GitLab 13.12 (end of life)", ""),
                                        (f"kibana-dev.{BANK}", [9200, 443], "Kibana", "Elasticsearch 6.8 (end of life)", "")]:
-        ip = f"198.18.1.{len(scan) % 200 + 20}"
+        ip = next(third_party)
         add_scan(h, ip, ports, title, tech, cert_org=org)
         if "promo" in h or "offers" in h or "refer" in h:
             add_dns(h, "A", ip)

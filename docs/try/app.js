@@ -9,7 +9,7 @@
   var TITLES = { overview: ["Exposure overview", "Every internet-facing name, matched across scan, DNS, WAF, cloud and inventory records"],
                  queue: ["Gap queue", "Every asset that needs action, most severe first"],
                  detail: ["Asset detail", "The evidence trail across six sources, and who should own the fix"] };
-  var STEPS = ["Summarizing the evidence from six sources", "Ranking applications by AI_EMBED similarity to the evidence",
+  var STEPS = ["Reading the evidence from EXPOSURE_INVENTORY", "Ranking applications by AI_EMBED similarity to the evidence",
                "Choosing an owner with Cortex AI_COMPLETE"];
   var selHost = GAPS[0].host, run = 0, decisions = [];
 
@@ -73,9 +73,11 @@
     GAPS.forEach(function (a) { bu[a.business_unit] = bu[a.business_unit] || {}; bu[a.business_unit][a.status] = (bu[a.business_unit][a.status] || 0) + 1; });
     var units = Object.keys(bu).map(function (u) { var t = 0; Object.keys(bu[u]).forEach(function (s) { t += bu[u][s]; }); return { u: u, t: t }; })
       .sort(function (a, b) { return b.t - a.t || (a.u < b.u ? -1 : 1); });
-    var W = 560, rowH = 30, L = 150, max = units[0].t, st = D.statuses.slice(0, 4);
+    // Draw at the container's real width so the 12px labels stay 12px on a phone (no viewBox scaling).
+    var c = document.getElementById("chart-bu");
+    var W = Math.max(280, Math.floor(c.clientWidth || 560)), rowH = 30, L = Math.min(150, Math.round(W * 0.36)), max = units[0].t, st = D.statuses.slice(0, 4);
     var desc = units.map(function (x) { return x.u + " " + x.t; }).join(", ");
-    var s = svg("svg", { viewBox: "0 0 " + W + " " + (units.length * rowH + 8), role: "img", "aria-label": "Assets with a gap by business unit: " + desc });
+    var s = svg("svg", { viewBox: "0 0 " + W + " " + (units.length * rowH + 8), width: W, height: units.length * rowH + 8, role: "img", "aria-label": "Assets with a gap by business unit: " + desc });
     units.forEach(function (x, i) {
       var y = 4 + i * rowH, off = L;
       var t = svg("text", { x: L - 8, y: y + 18, "text-anchor": "end" }); t.textContent = x.u; s.appendChild(t);
@@ -87,7 +89,7 @@
       });
       var n2 = svg("text", { x: off + 6, y: y + 18 }); n2.textContent = x.t; s.appendChild(n2);
     });
-    var c = document.getElementById("chart-bu"); c.textContent = ""; c.appendChild(s);
+    c.textContent = ""; c.appendChild(s);
     var lg = document.getElementById("legend"); lg.textContent = "";
     st.forEach(function (stat) { var sp = el("span"); var i = el("i"); i.style.background = COLOR[stat]; sp.appendChild(i); sp.appendChild(document.createTextNode(stat)); lg.appendChild(sp); });
     var ul = document.getElementById("status-list"); ul.textContent = "";
@@ -128,9 +130,9 @@
     document.getElementById("q-status").textContent = rows.length + " gaps in view.";
     table(document.getElementById("q-table"), [{ key: "severity", label: "Severity", render: sev },
       { key: "status", label: "Status", render: function (td, r) { td.appendChild(pill(r.status)); } },
-      { key: "host", label: "Hostname", render: hostLink }, { key: "hosting", label: "Hosting" },
+      { key: "host", label: "Hostname", render: hostLink }, { key: "seen", label: "Seen by" }, { key: "hosting", label: "Hosting" },
       { key: "owner", label: "Owner (inventory)" }, { key: "risky_ports", label: "Risky ports", cls: "mono" },
-      { key: "technology", label: "Technology" }, { key: "seen", label: "Seen by" }],
+      { key: "technology", label: "Technology" }],
       rows.map(function (a) {
         var seen = [["in_scan", "Scan"], ["in_dns", "DNS"], ["in_cmdb", "CMDB"], ["in_cloud", "Cloud"], ["on_waf", "WAF"]]
           .filter(function (x) { return a[x[0]]; }).map(function (x) { return x[1]; }).join(" · ");
@@ -224,10 +226,22 @@
     if (id === "overview") renderOverview();
     if (id === "queue") renderQueue();
     if (id === "detail") renderDetail();
-    if (location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
+    // "#page=<id>" never matches an element id, so the browser doesn't jump past the header to the section.
+    if (location.hash !== "#page=" + id) history.replaceState(null, "", "#page=" + id);
     window.scrollTo(0, 0);
   }
   document.querySelectorAll(".nav").forEach(function (b) { b.addEventListener("click", function () { show(b.getAttribute("data-page")); }); });
-  var first = location.hash.slice(1);
+  var resizeTimer;
+  window.addEventListener("resize", function () {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function () { if (!document.getElementById("overview").hidden) renderOverview(); }, 150);
+  });
+  var first = location.hash.replace(/^#(page=)?/, "");  // also accepts older #overview links
   show(TITLES[first] ? first : "overview");
+  window.addEventListener("hashchange", function () {
+    var id = location.hash.replace(/^#(page=)?/, "");
+    if (TITLES[id]) show(id);
+  });
+  // Older #overview links still name an element; undo the browser's jump once the page has loaded.
+  window.addEventListener("load", function () { window.scrollTo(0, 0); });
 })();

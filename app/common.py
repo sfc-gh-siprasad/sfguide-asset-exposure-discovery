@@ -15,6 +15,8 @@ ASSETS = os.path.join(os.path.dirname(__file__), "assets")
 # Sample-mode AI answers wait 4-8 seconds like real calls. Tests and screenshot capture set
 # AED_SAMPLE_DELAY=0 to skip the wait; readers never need to.
 DELAY = float(os.environ.get("AED_SAMPLE_DELAY", "1"))
+# One small shared pool for Live AI calls, instead of a new pool per click.
+EXECUTOR = concurrent.futures.ThreadPoolExecutor(max_workers=4, thread_name_prefix="cortex")
 # Status colors, most urgent first (same order as exposure.STATUSES). Also in docs/DESIGN.md and docs/try/try.css.
 STATUS_COLOR = {"Dangling DNS": "#B42318", "Shadow IT": "#B54708", "Ownership gap": "#6D3FD6", "Unprotected": "#0B6E8A",
                 "Managed": "#6B7280"}
@@ -97,7 +99,7 @@ def staged(steps: list, call=None, live_label: str = "Suggestion", done_label=No
     the measured latency. done_label(value, seconds) can name the outcome. Returns {"value", "error", "seconds"}.
     """
     start = time.monotonic()
-    future = concurrent.futures.ThreadPoolExecutor(max_workers=1).submit(call) if call is not None else None
+    future = EXECUTOR.submit(call) if call is not None else None
     per_step = random.uniform(4, 8) * DELAY / len(steps) if call is None else 1.5
     with st.status(":shimmer[Working]", type="compact", expanded=True) as outer:
         for i, step in enumerate(steps):

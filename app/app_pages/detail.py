@@ -65,7 +65,7 @@ with right:
         if r["status"] in X.NEEDS_OWNER:
             st.subheader("Suggested owner")
             key = f"sugg_{host}_{ctx['live']}"
-            labels = ["Summarizing the evidence from six sources",
+            labels = ["Reading the evidence from EXPOSURE_INVENTORY",
                       "Ranking applications by AI_EMBED similarity to the evidence",
                       "Choosing an owner with Cortex AI_COMPLETE"]
             ask = st.button("Suggest an owner", icon=":material/person_search:", type="primary", key=f"ask_{host}")

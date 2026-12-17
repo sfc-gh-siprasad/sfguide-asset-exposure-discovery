@@ -37,11 +37,11 @@ view = q.assign(
                                                          ("in_cloud", "Cloud"), ("on_waf", "WAF")) if r[k]), axis=1),
     owner=q["owner_team"].replace("", "Unknown"))
 sel = st.dataframe(
-    view[["severity", "status", "host", "hosting", "owner", "risky_ports", "technology", "sources"]],
+    view[["severity", "status", "host", "sources", "hosting", "owner", "risky_ports", "technology"]],
     hide_index=True, on_select="rerun", selection_mode="single-row", key="queue_table",
     alt="Gaps sorted by severity with status, hosting, owner, risky ports, technology and the sources that see each one",
-    column_config={"severity": st.column_config.ProgressColumn("Severity", format="%d", min_value=0, max_value=100),
-                   "status": "Status", "host": st.column_config.TextColumn("Hostname", width="large"),
+    column_config={"severity": st.column_config.ProgressColumn("Severity", format="%d", min_value=0, max_value=100, width="small"),
+                   "status": "Status", "host": st.column_config.TextColumn("Hostname", width="medium"),
                    "hosting": "Hosting", "owner": "Owner (inventory)", "risky_ports": "Risky ports",
                    "technology": "Technology", "sources": "Seen by"})
 rows = sel.selection.rows
